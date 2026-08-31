@@ -1,0 +1,75 @@
+/* Customer Retention & Loyalty Management Platform - Enterprise Theme Color Variables & Design Tokens */
+
+:root {
+  /* Brand Primary Colors */
+  --crm-primary-50: #eef2ff;
+  --crm-primary-100: #e0e7ff;
+  --crm-primary-200: #c7d2fe;
+  --crm-primary-300: #a5b4fc;
+  --crm-primary-400: #818cf8;
+  --crm-primary-500: #6366f1;
+  --crm-primary-600: #4f46e5;
+  --crm-primary-700: #4338ca;
+  --crm-primary-800: #3730a3;
+  --crm-primary-900: #312e81;
+
+  /* Success Emerald Colors */
+  --crm-success-50: #ecfdf5;
+  --crm-success-100: #d1fae5;
+  --crm-success-200: #a7f3d0;
+  --crm-success-300: #6ee7b7;
+  --crm-success-400: #34d399;
+  --crm-success-500: #10b981;
+  --crm-success-600: #059669;
+  --crm-success-700: #047857;
+
+  /* Warning Amber Colors */
+  --crm-warning-50: #fffbeb;
+  --crm-warning-100: #fef3c7;
+  --crm-warning-200: #fde68a;
+  --crm-warning-300: #fcd34d;
+  --crm-warning-400: #fbbf24;
+  --crm-warning-500: #f59e0b;
+  --crm-warning-600: #d97706;
+
+  /* Danger Rose Colors */
+  --crm-danger-50: #fff1f2;
+  --crm-danger-100: #ffe4e6;
+  --crm-danger-200: #fecdd3;
+  --crm-danger-300: #fda4af;
+  --crm-danger-400: #fb7185;
+  --crm-danger-500: #f43f5e;
+  --crm-danger-600: #e11d48;
+
+  /* Neutral Slate Colors */
+  --crm-slate-50: #f8fafc;
+  --crm-slate-100: #f1f5f9;
+  --crm-slate-200: #e2e8f0;
+  --crm-slate-300: #cbd5e1;
+  --crm-slate-400: #94a3b8;
+  --crm-slate-500: #64748b;
+  --crm-slate-600: #475569;
+  --crm-slate-700: #334155;
+  --crm-slate-800: #1e293b;
+  --crm-slate-900: #0f172a;
+
+  /* Component Dimensions */
+  --crm-header-height: 64px;
+  --crm-sidebar-width: 256px;
+  --crm-sidebar-collapsed-width: 72px;
+  --crm-card-border-radius: 12px;
+  --crm-button-border-radius: 8px;
+}
+
+.dark {
+  --crm-slate-50: #0f172a;
+  --crm-slate-100: #1e293b;
+  --crm-slate-200: #334155;
+  --crm-slate-300: #475569;
+  --crm-slate-400: #64748b;
+  --crm-slate-500: #94a3b8;
+  --crm-slate-600: #cbd5e1;
+  --crm-slate-700: #e2e8f0;
+  --crm-slate-800: #f1f5f9;
+  --crm-slate-900: #f8fafc;
+}
